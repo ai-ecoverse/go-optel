@@ -1,5 +1,7 @@
 # go-optel
 
+![Signal fires burn from hill to hill across misty mountains at dusk](https://raw.githubusercontent.com/ai-ecoverse/go-optel/main/docs/hero.webp)
+
 [![Go Reference](https://pkg.go.dev/badge/github.com/ai-ecoverse/go-optel.svg)](https://pkg.go.dev/github.com/ai-ecoverse/go-optel)
 
 A dependency-free Go client for Adobe's [helix-rum-js](https://github.com/adobe/helix-rum-js) wire format, the operational telemetry (OpTel) beacons that SLICC's web pages and native apps send. It is used by [slicc-cli](https://github.com/ai-ecoverse/slicc-cli). OpTel is Adobe's RUM-style operational telemetry, not OpenTelemetry.
